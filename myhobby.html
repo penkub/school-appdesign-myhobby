@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deadlock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Suez+One&display=swap" rel="stylesheet">
+  
+  <style>
+    *{
+      margin: 0;
+      box-sizing: border-box;
+    }
+    :root {
+      --bg: #2A2614;
+      --bg_sect: #152124;
+      --text: #F7E9D5;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text_sect);
+      font-weight: 510;
+      font-size: large;
+      transition-duration: 300ms;
+    }
+    nav a:hover{
+      color:white;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:16;
+    }
+    nav {
+      background: var(--bg_sect);
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 16px;
+    }
+    @media (max-width: 600px){
+      .cards {grid-template-columns:1fr;}
+      nav {flex-direction: column;
+          align-items:start;
+          gap: 5px;    
+      }
+    }
+    #secret {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      position: absolute;
+      height: 50vh;
+      width: 50vh;
+      display: flex;
+      justify-content:center;
+      align-items:center;
+      background-color: black;
+    }
+    .hidden { display: none !important }
+    .card {
+      border-radius: 5px;
+      padding: 3px;
+    }
+    main {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    #opening {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      padding:  1rem;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Suez One", serif;
+      font-weight: 400;
+      font-style: normal;
+      text-shadow: 4px 2px var(--bg_sect);
+    }
+    body.dark {
+      --bg: #152124;
+      --bg_sect: #2A2614;
+      --text: #F7E9D5;
+    }
+    #addNum label { display: block; margin: 8px 0; }
+    #addNum input { font: inherit; padding: 6px 10px; width: 120px; }
+    #clickme{
+      padding:2px
+    }
+    .paragraphText {
+      margin-left: 2rem;
+    }
+    .info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    #calBtn {
+      max-width: 200px;
+    }
+  </style>
+ </head>
+<body>
+  <header>
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#rqm">Requirements</a>
+      <a href="#combos">Interesting Combos</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#qna">QnA</a>
+       <a href="#bmi">Add Number</a>
+      <button id="clickme">
+        Click Me!
+      </button>
+    </nav>
+    <div id="opening">
+      <h1>
+      Play Deadlock!
+      </h1>
+      <p1>Let's play this masterpiece birthed by Valve with me.</p1>
+       <button id="themeBtn" class="btn">change theme</button>
+    </div>
+    
+    
+    
+  </header>
+  <main>
+      <div id="secret" class="hidden">
+        YOOOOOOOOOOOO
+    </div>
+      <section class="info" id="about">
+        <h2>
+          Get to Know Me!
+        </h2>
+        <p class="paragraphText">
+          My name is Pitch. I am a student from Thailand. I love playing Deadlock; so much so that I used my passion for the game to create a website for this assignment!
+        </p>
+      </section>
+      <section class="info" id="rqm">
+        <h2>
+          Requirements
+        </h2>
+        <p class="paragraphText">
+          There are a few requirements for you to play this game with me. The first one and most important one is you have to have this game downloaded on your pc. And the last one is you gotta be chill.
+        </p>
+      </section>
+      <section class="info" id="combos">
+        <h2>
+          Combo Ideas
+        </h2>
+        <ul>
+          <li>Ivy + Dynamo; The Ivy player can use her ult to grab dynamo and drop him into the enemy team. The Dynamo player then activates his ultimate; potentially wiping the whole enemy team</li>
+          <li>Ivy + Dynamo; The Ivy player can use her ult to grab dynamo and drop him into the enemy team. The Dynamo player then activates his ultimate; potentially wiping the whole enemy team</li>
+          <li>Haze + Mo&krill; The Mo&krill player ults an enemy hero, then Haze can just hold down m1, or press 4 and your team gets + 1k souls.</li>
+        </ul>
+        
+        </div>
+      </section>
+      <section class="info" id="qna">
+        <h2>
+          QnA
+        </h2>
+        <div class="cards">
+          <article class="card">
+            <h3>When do I usually play deadlock?</h3>
+            <p>
+              I usually play deadlock during Friday nights, and the weekends.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Which heroes do I play?</h3>
+            <p>
+              I am a lash main. I also play Wraith, Infernus, and a bit of Venator.
+            </p>
+          </article>
+          <article class="card">
+            <h3>What do I hate the most about this game?</h3>
+            <p>
+              My random teammates.
+            </p>
+          </article>
+      </section>
+      <section class="info" id="gallery">
+        <h2>
+          Gallery
+        </h2>
+        <div>
+          <img src="pic_01.jpg" alt="pic_01"/>
+          <img src="pic_02.jpg" alt="pic_02"/>
+          <img src="pic_03.jpg" alt="pic_03"/>
+        </div>
+      </section>
+     <section class="info" id="multNum">
+      <h2>Add Two Numbers</h2>
+      <p>Why have this? I don't know.</p>
+      <label>Number A<input id="numA" type="number" placeholder="ex 50"></label>
+      <label>Number B<input id="numB" type="number" placeholder="ex 160"></label>
+      <button id="calBtn" class="btn">Calculate</button>
+      <p id="result"></p>
+    </section>
+    </main>
+    <footer>
+      This is a footer. I don't really know what to put in here ;-;
+    </footer>
+  <script>
+    const button = document.querySelector("#clickme")
+    const secret = document.querySelector("#secret")
+    button.addEventListener("click", () => {
+      secret.classList.toggle("hidden");
+    })
+    const themeBtn = document.querySelector("#themeBtn");
+    themeBtn.addEventListener("click", () => {document.body.classList.toggle("dark");})
+    const multNum = document.querySelector("#multNum");
+    const numA = document.querySelector("#numA");
+    const numB = document.querySelector("#numB");
+    const result = document.querySelector("#result");
+    bmiBtn.addEventListener("click", function () {
+      const numAVal = Number(numA.value);
+      const numBVal = Number(numB.value);
+      const val = numAVal*numBVal;
+      result.textContent = "The result is: " + val;
+    });
+  </script>
+</body>
+</html>
